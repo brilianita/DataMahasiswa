@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "675834501366",
+    "project_id": "proyekfirebasemahasiswa",
+    "storage_bucket": "proyekfirebasemahasiswa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:675834501366:android:cddfdaf67d1090317674d7",
+        "android_client_info": {
+          "package_name": "com.testfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNmLYNTZHL0_nil-9xFsZu6pO5CCtV8pA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
